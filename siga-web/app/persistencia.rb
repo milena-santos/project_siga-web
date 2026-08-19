@@ -1,8 +1,8 @@
 require "json"
-require_relative "alunos"
-require_relative "disciplinas"
+require_relative "models/alunos"
+require_relative "models/disciplina"
 
-ARQUIVO = "dados.json"
+ARQUIVO = File.expand_path("dados.json", File.dirname(__dir__))
 
 def salvar_dados(alunos, disciplinas)
   dados = {
